@@ -14,9 +14,7 @@ https://pierreboui.github.io/Cabinet-Pierre-Bouijoux-Avocat/
 ## Structure
 
 Site statique (HTML/CSS), sans dépendance ni build. Feuille de style :
-`css/style.css`. Photo : `images/hero.jpg` (Pexels, photographe Tkirkgoz,
-licence libre d'utilisation) — en bannière d'accueil et en fond de la page
-d'accueil. Police : Arial Nova Light (avec repli Segoe UI / Arial).
+`css/style.css`. Police : Arial Nova Light (avec repli Segoe UI / Arial).
 SEO : `sitemap.xml` et `robots.txt` à la racine.
 
 ## Modification
