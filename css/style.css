@@ -89,8 +89,13 @@ html { scroll-behavior: smooth; }
 
 .hero-image {
   position: relative;
-  background: linear-gradient(rgba(21, 36, 58, 0.72), rgba(21, 36, 58, 0.55)),
-              url("../images/hero.jpg") center / cover no-repeat, var(--bleu);
+  background-color: var(--bleu);
+  background-image:
+    linear-gradient(rgba(21, 36, 58, 0.55), rgba(21, 36, 58, 0.40)),
+    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: #fff;
   text-align: center;
   padding: 6.5rem 1.75rem 4.5rem;
@@ -135,6 +140,22 @@ h3 {
 main { padding: 0 0 2rem; }
 
 .credits { font-size: 0.8rem; color: var(--gris); font-style: italic; margin-top: 2rem; }
+
+/* Apparition au defilement */
+.reveal {
+  opacity: 0;
+  transform: translateX(-3.5rem);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
 
 section { margin-bottom: 1.5rem; }
 
