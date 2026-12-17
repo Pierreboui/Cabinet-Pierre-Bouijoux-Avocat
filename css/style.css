@@ -24,12 +24,9 @@ body {
 /* Fond photo derriere l'accueil et la presentation */
 body.bg-photo {
   background-color: var(--blanc-casse);
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)),
-    url("../images/hero.jpg");
+  background-image: url("../images/hero.jpg");
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
   background-repeat: no-repeat;
 }
 
@@ -143,8 +140,14 @@ ul { padding-left: 1.25rem; }
 li { margin-bottom: 0.4rem; }
 
 .panel {
-  background: rgba(255, 255, 255, 0.88);
-  padding: 1.5rem 1.75rem;
+  background-color: var(--blanc-casse);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.62)),
+    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem 2.25rem;
   border-left: 4px solid var(--bleu);
 }
 
