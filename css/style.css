@@ -1,0 +1,118 @@
+:root {
+  --bleu: #1f3a5f;
+  --bleu-clair: #3d6098;
+  --encre: #22272e;
+  --gris: #5a626d;
+  --fond: #ffffff;
+  --fond-alt: #f4f6f9;
+  --or: #b08d3f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--encre);
+  background: var(--fond);
+  line-height: 1.7;
+}
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; }
+
+header {
+  background: var(--bleu);
+  color: #fff;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+}
+
+.brand span {
+  display: block;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #cfd9e8;
+  letter-spacing: 0.02em;
+}
+
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
+
+nav a {
+  color: #e8edf5;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a:hover, nav a[aria-current="page"] { color: var(--or); }
+
+main { padding: 2.5rem 1.25rem 3rem; }
+
+h1 {
+  font-size: 2rem;
+  color: var(--bleu);
+  margin: 0 0 1.5rem;
+  border-bottom: 3px solid var(--or);
+  padding-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: var(--bleu);
+  margin-top: 2rem;
+}
+
+.hero {
+  background: var(--fond-alt);
+  border-left: 4px solid var(--bleu);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.hero h1 { border: none; margin: 0 0 0.5rem; padding: 0; }
+
+.lead { font-size: 1.1rem; font-style: italic; color: var(--gris); margin: 0; }
+
+section { margin-bottom: 1.5rem; }
+
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.4rem; }
+
+.cta {
+  background: var(--fond-alt);
+  border-left: 4px solid var(--or);
+  padding: 1rem 1.5rem;
+  margin-top: 2rem;
+}
+
+address { font-style: normal; }
+
+.disclaimer { font-size: 0.9rem; color: var(--gris); font-style: italic; }
+
+a { color: var(--bleu-clair); }
+a:hover { color: var(--or); }
+
+footer {
+  background: var(--bleu);
+  color: #cfd9e8;
+  padding: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+footer a { color: #e8edf5; text-decoration: none; }
+footer a:hover { color: var(--or); }
+footer .container { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; }
