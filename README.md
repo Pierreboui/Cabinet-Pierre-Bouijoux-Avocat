@@ -15,6 +15,8 @@ https://pierreboui.github.io/Cabinet-Pierre-Bouijoux-Avocat/
 
 Site statique (HTML/CSS), sans dépendance ni build. Feuille de style :
 `css/style.css`. Police : Arial Nova Light (avec repli Segoe UI / Arial).
+Photo de la page compétences : `images/competences.jpg`
+(Pexels, photographe Serinus, libre d'utilisation).
 SEO : `sitemap.xml` et `robots.txt` à la racine.
 
 ## Modification

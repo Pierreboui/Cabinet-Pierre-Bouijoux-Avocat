@@ -150,6 +150,21 @@ address { font-style: normal; }
 
 .credits { font-size: 0.8rem; color: var(--gris); font-style: italic; margin-top: 2rem; }
 
+/* Page competences : photo a droite du texte justifie */
+.justify p, .justify li { text-align: justify; }
+
+.side-photo {
+  float: right;
+  width: 300px;
+  max-width: 42%;
+  margin: 0 0 1.5rem 1.75rem;
+  border: 1px solid rgba(31, 58, 95, 0.18);
+}
+
+@media (max-width: 600px) {
+  .side-photo { float: none; display: block; width: 100%; max-width: 100%; margin: 0 0 1.5rem; }
+}
+
 a { color: var(--bleu-clair); }
 a:hover { color: var(--or); }
 
