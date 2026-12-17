@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Agent d'evolution du site vitrine du Cabinet Pierre BOUIJOUX"
 requires-python = ">=3.12"
 dependencies = [
-  "mistralai-agents>=1.1.0",
+  "mistralai-agents[cloud]>=1.1.0",
 ]
 
 [tool.mistralai.agents]
