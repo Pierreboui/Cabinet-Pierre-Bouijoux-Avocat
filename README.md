@@ -3,27 +3,23 @@
 Site vitrine public du cabinet, publié sur GitHub Pages :
 https://pierreboui.github.io/Cabinet-Pierre-Bouijoux-Avocat/
 
-## Page unique
+## Pages
 
-Le site est une **page unique** (`index.html`) à défilement, avec des sections ancrées :
-
-- `#presentation` — présentation du cabinet
-- `#competences` — champs de compétence
-- `#honoraires` — modalités d'honoraires
-- `#contact` — coordonnées
-- `#mentions-legales` — mentions légales
-
-Les anciennes pages (`competences.html`, `honoraires.html`, `contact.html`,
-`mentions-legales.html`) sont des redirections vers les ancres correspondantes.
+- `index.html` — accueil et présentation du cabinet (photo en fond de page)
+- `competences.html` — champs de compétence
+- `honoraires.html` — modalités d'honoraires
+- `contact.html` — coordonnées
+- `mentions-legales.html` — mentions légales
 
 ## Structure
 
 Site statique (HTML/CSS), sans dépendance ni build. Feuille de style :
-`css/style.css`. Photo de fond de l'accueil : `images/hero.jpg`
-(Pexels, photographe Brandiboy, licence libre d'utilisation).
+`css/style.css`. Photo : `images/hero.jpg` (Pexels, photographe Brandiboy,
+licence libre d'utilisation) — en bannière d'accueil et en fond de la page
+d'accueil. Police : Arial Nova Light (avec repli Segoe UI / Arial).
 SEO : `sitemap.xml` et `robots.txt` à la racine.
 
 ## Modification
 
-Éditer `index.html` (ou `css/style.css`) directement, puis pousser sur
-`main` : GitHub Pages republie automatiquement le site.
+Éditer les fichiers HTML directement, puis pousser sur `main` : GitHub Pages
+republie automatiquement le site.
